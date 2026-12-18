@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="web/logo.png" width="112" alt="OpenKEY">
+  <img src="web/logo.png" width="112" alt="Harmony">
 </p>
 
-<h1 align="center">OpenKEY</h1>
+<h1 align="center">Harmony</h1>
 
 <p align="center">
   <strong>A local control center for the Attack Shark X820 Ultra / AK820 Ultra</strong><br>
@@ -10,87 +10,85 @@
 </p>
 
 <p align="center">
-  <a href="README.es.md">Español</a> · <strong>English</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaiizu/openkey/releases/latest"><img alt="Release" src="https://img.shields.io/badge/release-v1.2.1-2ea44f?style=flat-square"></a>
+  <a href="https://github.com/Harshit-Patel01/AttackShark-x820-ultra/releases/latest"><img alt="Release" src="https://img.shields.io/badge/release-v1.2.4-2ea44f?style=flat-square"></a>
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square&logo=windows&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="UI" src="https://img.shields.io/badge/UI-vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img alt="License" src="https://img.shields.io/github/license/kaiizu/openkey?style=flat-square">
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/en/overview.jpeg" alt="OpenKEY overview">
-</p>
 
-OpenKEY is a lightweight, local alternative to the official driver for the **Attack Shark X820 Ultra** (also sold as the **AK820 Ultra**). It talks to the keyboard directly over USB HID and serves the interface from your own PC at `127.0.0.1`: no account, no cloud service, no telemetry and no background workers.
+
+Harmony is a lightweight, local alternative to the official driver for the **Attack Shark X820 Ultra** (also sold as the **AK820 Ultra**). It talks to the keyboard directly over USB HID — wired or through the **2.4G dongle** — and serves the interface from your own PC at `127.0.0.1`: no account, no cloud service, no telemetry and no background workers.
 
 > [!TIP]
-> If you only want to use the app, download the latest release, extract the folder and run `OpenKEY.exe`. Python is not required.
+> If you only want to use the app, download the latest release, extract the folder and run `Harmony.exe`. Python is not required.
 
 ## Download
 
 <p align="center">
-  <a href="https://github.com/kaiizu/openkey/releases/latest"><img alt="Download OpenKEY" src="https://img.shields.io/badge/Download-OpenKEY%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/Harshit-Patel01/AttackShark-x820-ultra/releases/latest/download/Harmony.zip"><img alt="Download Harmony" src="https://img.shields.io/badge/Download-Harmony%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
-- Download `OpenKEY-1.2.1-win64.zip` from [Releases](https://github.com/kaiizu/openkey/releases/latest).
-- Extract the **whole folder**. Do not move `OpenKEY.exe` away from `_internal`.
-- Run `OpenKEY.exe`. Windows SmartScreen may ask for confirmation because the binary is not signed.
+- Download `Harmony.zip` from [Releases](https://github.com/Harshit-Patel01/AttackShark-x820-ultra/releases/latest). The link always points at the newest release, and the asset name never changes, so it keeps working after every version.
+- Extract the **whole folder**. Do not move `Harmony.exe` away from `_internal`.
+- Run `Harmony.exe`. Windows SmartScreen may ask for confirmation because the binary is not signed.
 
 > [!IMPORTANT]
-> OpenKEY **does not update the firmware**. It only configures the keyboard through the HID commands already present in the firmware. If the official driver is open, close it before applying changes.
+> Harmony **does not update the firmware**. It only configures the keyboard through the HID commands already present in the firmware. If the official driver is open, close it before applying changes.
 
 ## Features
 
 | Module | What it does |
 | --- | --- |
-| **Overview** | Model, firmware, active profile, polling rate, debounce, main/side lighting and HID path. |
-| **Lighting** | All firmware effects, brightness, speed, color, *dazzle* and variant for the main light and side strip. |
-| **Reactive ripple** | PC-rendered “Water drop” effect sent over `0x0F`, with no flash writes. Includes a preset and manual/global triggering. |
-| **Per-key color** | Editor over the real 80-key layout, with read-before-write validation and `LightUserPicture` activation. |
+| **Overview** | Model, firmware, active profile, polling rate, debounce, main/side lighting, HID path and the connection mode. |
+| **Lighting** | All firmware effects, brightness (0–4), speed, color, *dazzle* and variant/direction. Every change is written to the keyboard immediately. |
+| **Dynamic effects** | Screen color and Music flow, animated by Harmony itself: it captures the screen and the system audio and streams the frames to the keyboard. No service in between, and the effect you left on resumes when Harmony starts again. |
+| **Per-key color** | Editor over the real 80-key layout; Harmony reads the current map, verifies the write and enables the custom colour mode. |
 | **Screen** | 128×128 images and GIFs, fit/rotation, 60 frames, shared bounding box, clock and page playback mode. |
 | **Keys** | Remap a key, combo or macro per profile/layer, capture a physical key and protect the Fn key. |
-| **Macros** | 50 slots of 256 bytes, recording, event editing and verified writes with `0x0B`. |
+| **Macros** | 50 slots of 256 bytes, recording, event editing and verified writes. |
 | **Backups** | JSON export/import of profiles and layers, with a verified full restore. |
-| **Music** | Windows output sync through WASAPI loopback, a built-in FFT and 21×6 RGB frames. |
-| **Appearance** | **Español/English** interface and **Graphite**, **Cobalt** and **Mercury** themes. |
+| **Startup** | One toggle button to start Harmony with Windows (a per-user entry, so it appears in Task Manager → Startup apps) and to remove it again. Harmony starts in the background so the dynamic effects keep running. |
+| **Interface** | English-only cream-and-ink design with festival accents, rolling text hover, sharp corners and a local 2D keyboard preview. The running version is shown in the sidebar and in Settings → Information. |
+
+> [!NOTE]
+> **Music flow** is audio-driven by Harmony: it captures this PC's system audio (WASAPI loopback) and turns it into the bars the keyboard shows. The **Variant** buttons pick Upright, Separate or **Intersect** (left-to-right bars, the default), and **Speed** sets how quickly the response moves.
+>
+> **Screen color** mirrors the display: Harmony averages what is on screen and shows that colour on the keyboard.
+>
+> Both streams are Harmony's own and go straight to the keyboard over HID: there is no service in between, so the official driver does not need to be installed or running.
+>
+> The keyboard keeps the effect selected, so Harmony picks it up again on the next start (even when it starts without a browser window) and the bars or the colour start moving without clicking anything.
 
 ## Screenshots
 
-| Lighting | Reactive ripple |
+| Lighting | Screen |
 | :---: | :---: |
-| ![Lighting](docs/screenshots/en/lighting.jpeg) | ![Reactive ripple](docs/screenshots/en/ripple.jpeg) |
+| ![Lighting](docs/screenshots/en/lighting.jpeg) | ![Screen](docs/screenshots/en/screen.jpeg) |
 
-| Screen | Keys |
+| Keys | Macros |
 | :---: | :---: |
-| ![Screen](docs/screenshots/en/screen.jpeg) | ![Keys](docs/screenshots/en/keys.jpeg) |
+| ![Keys](docs/screenshots/en/keys.jpeg) | ![Macros](docs/screenshots/en/macros.jpeg) |
 
-| Macros | Settings |
-| :---: | :---: |
-| ![Macros](docs/screenshots/en/macros.jpeg) | ![Settings](docs/screenshots/en/settings.jpeg) |
-
-<p align="center">
-  <img src="docs/screenshots/en/appearance.jpeg" alt="OpenKEY in English with the Cobalt theme" width="820">
-  <br>
-  <sub>English + Cobalt theme · choose the interface language and theme in Settings → Appearance.</sub>
-</p>
+| Settings |
+| :---: |
+| ![Settings](docs/screenshots/en/settings.jpeg) |
 
 ## How it works
 
 ```mermaid
 flowchart LR
     UI["Web interface<br/>HTML + CSS + JS"] -->|HTTP JSON<br/>127.0.0.1| Server["Python server<br/>butler/server.py"]
-    Server -->|HID feature reports<br/>ctypes| KB["X820 Ultra keyboard"]
-    Audio["Windows audio<br/>WASAPI loopback"] --> Server
-    Server -->|0x0F frames| KB
+    Server -->|HID feature reports<br/>ctypes| KB["X820 Ultra keyboard<br/>USB cable or 2.4G dongle"]
+    Server -->|GDI screen + WASAPI audio<br/>dynamic frames| KB
 ```
 
 - **Backend:** Python + `ctypes` over `hid.dll` / `setupapi.dll`. No Node, Electron or WebHID.
 - **Frontend:** plain HTML, CSS and JavaScript served locally.
 - **HID:** 64-byte feature reports. Commands and packet layouts are documented in [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
+- **Connection:** always direct HID. The same code path serves the USB cable and the **2.4G dongle**: Harmony handles the receiver's handshake itself, with no service in between. **Auto** rescans for a few seconds when the device is absent, **Direct HID** fails immediately. `POST /api/connection` switches between them.
+- **Dynamic effects:** `Screen color` and `Music flow` are captured and streamed by Harmony itself. Nothing is delegated to the official driver.
 - **No runtime dependencies:** everything runs on the Python standard library and the files in `web/`.
 
 ### Device
@@ -98,17 +96,18 @@ flowchart LR
 | Field | Value |
 | --- | --- |
 | Model | Attack Shark X820 Ultra / AK820 Ultra |
-| VID / PID (wired) | `0x3151` / `0x5002` |
+| VID / PID (wired) | `0x3151` / `0x5056` (older firmware `0x5002`) |
+| VID / PID (2.4G dongle) | `0x3151` / `0x5052` (or `0x5006`) |
 | Device ID | `3461` (`0x0D85`) |
 | Screen | 128 × 128, RGB565 |
 | Reference firmware | Attack Shark Driver v4 3.2.20 |
 
 ## Install from source
 
-Requirements: **Windows 10/11**, Python **3.10+** (tested with 3.15) and the keyboard connected over USB.
+Requirements: **Windows 10/11**, Python **3.10+** (tested with 3.15) and the keyboard connected over USB or its 2.4G dongle.
 
 ```powershell
-git clone https://github.com/kaiizu/openkey.git
+git clone https://github.com/Harshit-Patel01/attackShark-x820-ultra
 cd openkey
 python run.py
 ```
@@ -116,11 +115,11 @@ python run.py
 You can also use the included launchers:
 
 ```text
-OpenKEY.bat                 # with console
-OpenKEY (sin consola).vbs   # background
+Harmony.bat                 # with console
+Harmony (sin consola).vbs   # background
 ```
 
-The UI is available at `http://127.0.0.1:8737/`. If the port is busy, the next instance uses the next free port.
+The UI is available at `http://127.0.0.1:8737/`. Starting Harmony again while it is running only reopens the window: the instance that is already animating the effects is left alone. Use **Quit Harmony** in the app (or `--replace` on the command line) to restart it.
 
 ### Build the `.exe`
 
@@ -128,18 +127,20 @@ The UI is available at `http://127.0.0.1:8737/`. If the port is busy, the next i
 .\tools\build_exe.ps1
 ```
 
-The script creates a local `.venv-build`, installs PyInstaller from `requirements-dev.txt` and produces `dist\OpenKEY\OpenKEY.exe` as an *onedir* build without a console. Close OpenKEY before rebuilding.
+The script creates a local `.venv-build`, installs PyInstaller from `requirements-dev.txt` and produces `dist\Harmony\Harmony.exe` as an *onedir* build without a console. Close Harmony before rebuilding.
 
 ## Quick usage
 
 <details>
-<summary><strong>Lighting and reactive ripple</strong></summary>
+<summary><strong>Lighting</strong></summary>
 
-The tab is split into **Keyboard effects**, **Reactive ripple · Water drop** and **Per-key color**.
+The tab is split into **Keyboard effects** and **Per-key color**.
 
-- **Effects:** choose a category, adjust color/brightness/speed and press **Apply lighting**. The side strip has its own card.
-- **Water drop:** smooth rings from every key, rendered on the PC and sent at 15/20/30 fps. It uses `GetAsyncKeyState`, not a global hook. Stopping restores your previous lighting.
-- **Firmware ripple:** stores the native Ripple mode for use with the app closed.
+- **Effects:** choose a category or an effect chip and adjust color, brightness, speed and variant. There is no Apply button: the keyboard is updated as soon as you pick or release a control, and a popup appears only if the write fails. Picking an effect, moving brightness/speed or toggling *dazzle* keeps the colour the keyboard already has — the colour shown in the form is read back from the keyboard, and only changing the colour itself sends a new one.
+- **Brightness** goes from 0 to 4. The firmware has no level 5; the official driver clamps every effect to 4 as well.
+- **Variant / direction** is a row of buttons with the firmware options for the current effect (Wave → Right / Left / Down / Up, Music flow → Upright / Separate / Intersect, and so on). Music flow defaults to Intersect.
+- **Side strip:** the same controls for the LED strip, with a segmented preview.
+- **Dynamic effects:** picking **Screen color** or **Music flow** writes the firmware effect over HID and starts Harmony's own frame stream. There is no Start/Stop button and no external service: Harmony captures the screen or the audio and writes the frames. Picking any other effect stops the stream. If a capture source cannot be opened, the **Dynamic effects** row on Overview shows the reason and the slot stays idle (dim white frame or static bars).
 - **Per-key color:** reads the current map, lets you paint over the layout and verifies the read-back before enabling custom mode.
 
 </details>
@@ -147,12 +148,12 @@ The tab is split into **Keyboard effects**, **Reactive ripple · Water drop** an
 <details>
 <summary><strong>Screen and GIFs</strong></summary>
 
-Drag an image or GIF. OpenKEY scales it to 128×128, converts it to RGB565 and sends only the rectangle containing non-black pixels.
+Drag an image or GIF. Harmony scales it to 128×128, converts it to RGB565 and sends only the rectangle containing non-black pixels.
 
 - **Up to 60 frames and 2 MB.**
 - GIFs over 1.5 MB can be compressed or uploaded in full.
 - GIFs over 60 frames can be compressed (uniform sampling) or trimmed to the first 60.
-- **Keep this page after upload** pins the page with `0x2F`, so the GIF does not jump back to an older image.
+- **Keep this page after upload** pins the current page, so the GIF does not jump back to an older image.
 
 </details>
 
@@ -162,30 +163,22 @@ Drag an image or GIF. OpenKEY scales it to 128×128, converts it to RGB565 and s
 - Choose a profile and layer, select a key and assign a key, combo or macro.
 - **Fn** is protected so the function layer keeps working.
 - JSON backups include profiles 0/1 and base/Fn layers; restore writes and verifies them.
-- Macros have 50 slots of 256 bytes and are stored with `0x0B`; assign them from **Keys → Macro**.
-
-</details>
-
-<details>
-<summary><strong>Music and appearance</strong></summary>
-
-- **Music** captures the Windows default output through WASAPI loopback, computes a 1024-sample FFT and sends 21×6 frames over `0x0F`. It only runs while active.
-- **Appearance** switches between **Español/English** and the **Graphite**, **Cobalt** and **Mercury** themes. Preferences are stored in `localStorage`.
-- Preview a variant without changing your saved preferences with `?lang=en` or `?theme=cobalt`.
+- Macros have 50 slots of 256 bytes; record and edit them in **Macros** and assign them from **Keys → Macro**.
 
 </details>
 
 ## Status and limitations
 
-- Tested against the physical keyboard over USB.
-- The **2.4G receiver** and **Bluetooth** are not supported yet.
-- Music uses only the **Windows default output**.
+- Tested against the physical keyboard over USB and through the **2.4G dongle**; **Bluetooth** is not supported.
+- Harmony reads the current configuration over both links (profile, report rate, debounce, main and side lighting, key options and sleep timers); over the wireless receiver the only value not reported is the **RF version**.
+- **Images and GIFs upload over both links.** The 2.4G receiver confirms the upload differently from the cable (it echoes the start header instead of answering `A5 01`), and Harmony handles both. Wireless uploads are much slower — about 30 seconds per frame, because every data packet keeps the receiver's per-packet handshake — so Harmony warns before starting one and points to the cable, which uploads the same image in a few seconds.
+- **Screen color** and **Music flow** are captured and streamed by Harmony itself, so they work without the official driver installed. If a capture source cannot be opened (for example no active audio output for the loopback) the slot stays idle: a dim white frame or static bars, and Overview reports the reason.
 - No firmware update or USB recovery path is implemented.
 - The **Fn** key has a fixed red charging LED; it is not RGB and cannot be controlled by software.
 - The executable is unsigned; SmartScreen may ask for confirmation.
 
 > [!WARNING]
-> Do not flash firmware from other keyboards, including the AJAZZ AK820 Pro: it uses a different MCU, bootloader and update format. OpenKEY does not modify firmware.
+> Do not flash firmware from other keyboards, including the AJAZZ AK820 Pro: it uses a different MCU, bootloader and update format. Harmony does not modify firmware.
 
 ## Development
 
@@ -193,7 +186,6 @@ Drag an image or GIF. OpenKEY scales it to 128×128, converts it to RGB565 and s
 # Quick checks
 python -m compileall -q butler run.py tools
 node --check web\app.js
-node --check web\i18n.js
 python -m unittest discover -s tests -v
 
 # Development server
@@ -203,10 +195,10 @@ python run.py --no-browser
 .\tools\build_exe.ps1
 ```
 
-### i18n and themes
+### Interface and generated data
 
-- **Language:** Spanish is the source language. English translations live in `web/i18n.js`; a `MutationObserver` also translates dynamically generated text.
-- **Themes:** the base is in `web/cobalto.css`; `web/themes.css` contains Cobalt and Mercury, plus the Appearance picker.
+- **One stylesheet:** `web/style.css` holds the whole design — cream paper `#fefceb`, ink type `#1d1d1b`, green for active states, yellow for macros, orange for hover, `0px` corners and no gradients. Danger keeps its own red.
+- **English only:** all copy lives directly in `web/index.html`, `web/app.js` and the Python backend; there is no i18n layer or theme picker.
 - **Generated data:** do not edit `web/layout_ak820.json`, `web/keycodes.json` or `data/*.json` by hand; regenerate them with `tools/`.
 
 ### Repository layout
@@ -214,23 +206,21 @@ python run.py --no-browser
 ```text
 butler/                 Python backend
   core.py               YC3123 protocol, lights, screen, matrix and macros
-  audio.py              WASAPI loopback, FFT and 0x0F frames
-  ripple.py             Water drop reactive ripple
+  capture.py            screen (GDI) and audio (WASAPI loopback) capture
+  dynamics.py           Screen color / Music flow frame streams
   hidwin.py             HID through ctypes
   server.py             local HTTP server and JSON API
 web/                    interface
   index.html
   style.css
-  cobalto.css
-  themes.css            Graphite, Cobalt and Mercury
   app.js
-  i18n.js               Spanish → English
+  brand/                Harmony logos
   logo.png / logo.ico
 data/                   data extracted from the official driver
 docs/                   protocol, screenshots and prototypes
 tests/                  HID-mocked tests
 tools/                  extraction, probing and build scripts
-dist/OpenKEY/           packaged executable (not versioned)
+dist/Harmony/           packaged executable (not versioned)
 ```
 
 The full protocol, checksums and command reference are in [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
@@ -238,9 +228,9 @@ The full protocol, checksums and command reference are in [`docs/PROTOCOL.md`](d
 ## Security
 
 - Everything runs on `127.0.0.1`; nothing is sent to the Internet.
-- OpenKEY does not install drivers or modify the registry.
+- Harmony does not install drivers or modify the registry.
 - HID writes are not automatically retried after a communication failure: reconnect and read the state before trying again.
-- The official driver and OpenKEY share the same feature reports; close the official driver before applying changes.
+- The official driver and Harmony share the same feature reports; close the official driver before applying changes.
 
 ## License
 
@@ -250,4 +240,4 @@ MIT. See [`LICENSE`](LICENSE).
 
 Unofficial personal project. «Attack Shark», «X820 Ultra» and «AK820 Ultra» are trademarks of their respective owners. The protocol was obtained by statically analyzing the installed official app and verifying the keyboard responses; no proprietary driver code is distributed. The preview and local preset were inspired by [OpenKeyboard](https://openkeyboard.abhicracker.com/), which uses different protocols.
 
-Use OpenKEY at your own risk and keep a backup of your configuration.
+Use Harmony at your own risk and keep a backup of your configuration.
